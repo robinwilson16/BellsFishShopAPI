@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "SDtXApAR5NifCU0cCpsWB5BsQZMVsM9O/Px3qnkAd7I=",
+  "Source": "BellsFishShopAPI",
+  "BasePath": "_content/BellsFishShopAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

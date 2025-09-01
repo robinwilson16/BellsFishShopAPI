@@ -1,0 +1,6 @@
+@BellsFishShopAPI_HostAddress = http://localhost:5253
+
+GET {{BellsFishShopAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

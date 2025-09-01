@@ -1,0 +1,403 @@
+[
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.MenuController",
+    "Method": "GetAll",
+    "RelativePath": "Menu",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[BellsFishShopAPI.Models.Menu, BellsFishShopAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.MenuController",
+    "Method": "Create",
+    "RelativePath": "Menu",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "menu",
+        "Type": "BellsFishShopAPI.Models.Menu",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.MenuController",
+    "Method": "Get",
+    "RelativePath": "Menu/{menuID}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "menuID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BellsFishShopAPI.Models.Menu",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.MenuController",
+    "Method": "Update",
+    "RelativePath": "Menu/{menuID}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "menuID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "menu",
+        "Type": "BellsFishShopAPI.Models.Menu",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.MenuController",
+    "Method": "Delete",
+    "RelativePath": "Menu/{menuID}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "menuID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.MenuController",
+    "Method": "Get",
+    "RelativePath": "Menu/Ref/{menuRef}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "menuRef",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BellsFishShopAPI.Models.Menu",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.MenuController",
+    "Method": "Get",
+    "RelativePath": "Menu/Ref/{menuRef}/{itemName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "menuRef",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "itemName",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BellsFishShopAPI.Models.Menu",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.OutletController",
+    "Method": "GetAll",
+    "RelativePath": "Outlet",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[BellsFishShopAPI.Models.Outlet, BellsFishShopAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.OutletController",
+    "Method": "Create",
+    "RelativePath": "Outlet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "outlet",
+        "Type": "BellsFishShopAPI.Models.Outlet",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.OutletController",
+    "Method": "Get",
+    "RelativePath": "Outlet/{outletID}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "outletID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BellsFishShopAPI.Models.Outlet",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.OutletController",
+    "Method": "Update",
+    "RelativePath": "Outlet/{outletID}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "outletID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "outlet",
+        "Type": "BellsFishShopAPI.Models.Outlet",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.OutletController",
+    "Method": "Delete",
+    "RelativePath": "Outlet/{outletID}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "outletID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.OutletController",
+    "Method": "Get",
+    "RelativePath": "Outlet/Ref/{outletRef}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "outletRef",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BellsFishShopAPI.Models.Outlet",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.OutletOpeningTimeController",
+    "Method": "GetAll",
+    "RelativePath": "OutletOpeningTime",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[BellsFishShopAPI.Models.OutletOpeningTime, BellsFishShopAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.OutletOpeningTimeController",
+    "Method": "Create",
+    "RelativePath": "OutletOpeningTime",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "outletOpeningTime",
+        "Type": "BellsFishShopAPI.Models.OutletOpeningTime",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.OutletOpeningTimeController",
+    "Method": "Get",
+    "RelativePath": "OutletOpeningTime/{outletID}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "outletID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BellsFishShopAPI.Models.OutletOpeningTime",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.OutletOpeningTimeController",
+    "Method": "Update",
+    "RelativePath": "OutletOpeningTime/{outletID}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "outletID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "outletOpeningTime",
+        "Type": "BellsFishShopAPI.Models.OutletOpeningTime",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.OutletOpeningTimeController",
+    "Method": "Delete",
+    "RelativePath": "OutletOpeningTime/{outletID}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "outletID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BellsFishShopAPI.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[BellsFishShopAPI.WeatherForecast, BellsFishShopAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

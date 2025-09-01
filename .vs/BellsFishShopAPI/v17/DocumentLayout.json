@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShopAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEF7AAD-5CB3-4E59-ACC1-8BC4F2C6E62E}|BellsFishShopAPI\\BellsFishShopAPI.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshopapi\\bellsfishshopapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEF7AAD-5CB3-4E59-ACC1-8BC4F2C6E62E}|BellsFishShopAPI\\BellsFishShopAPI.csproj|solutionrelative:bellsfishshopapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEF7AAD-5CB3-4E59-ACC1-8BC4F2C6E62E}|BellsFishShopAPI\\BellsFishShopAPI.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshopapi\\bellsfishshopapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CBEF7AAD-5CB3-4E59-ACC1-8BC4F2C6E62E}|BellsFishShopAPI\\BellsFishShopAPI.csproj|solutionrelative:bellsfishshopapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEF7AAD-5CB3-4E59-ACC1-8BC4F2C6E62E}|BellsFishShopAPI\\BellsFishShopAPI.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshopapi\\bellsfishshopapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEF7AAD-5CB3-4E59-ACC1-8BC4F2C6E62E}|BellsFishShopAPI\\BellsFishShopAPI.csproj|solutionrelative:bellsfishshopapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEF7AAD-5CB3-4E59-ACC1-8BC4F2C6E62E}|BellsFishShopAPI\\BellsFishShopAPI.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshopapi\\bellsfishshopapi\\models\\menucategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEF7AAD-5CB3-4E59-ACC1-8BC4F2C6E62E}|BellsFishShopAPI\\BellsFishShopAPI.csproj|solutionrelative:bellsfishshopapi\\models\\menucategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEF7AAD-5CB3-4E59-ACC1-8BC4F2C6E62E}|BellsFishShopAPI\\BellsFishShopAPI.csproj|c:\\users\\robin.wilson\\source\\repos\\bellsfishshopapi\\bellsfishshopapi\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEF7AAD-5CB3-4E59-ACC1-8BC4F2C6E62E}|BellsFishShopAPI\\BellsFishShopAPI.csproj|solutionrelative:bellsfishshopapi\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MenuCategory.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShopAPI\\BellsFishShopAPI\\Models\\MenuCategory.cs",
+              "RelativeDocumentMoniker": "BellsFishShopAPI\\Models\\MenuCategory.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShopAPI\\BellsFishShopAPI\\Models\\MenuCategory.cs",
+              "RelativeToolTip": "BellsFishShopAPI\\Models\\MenuCategory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T01:06:51.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShopAPI\\BellsFishShopAPI\\Models\\Menu.cs",
+              "RelativeDocumentMoniker": "BellsFishShopAPI\\Models\\Menu.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShopAPI\\BellsFishShopAPI\\Models\\Menu.cs",
+              "RelativeToolTip": "BellsFishShopAPI\\Models\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T01:06:34.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShopAPI\\BellsFishShopAPI\\Program.cs",
+              "RelativeDocumentMoniker": "BellsFishShopAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShopAPI\\BellsFishShopAPI\\Program.cs",
+              "RelativeToolTip": "BellsFishShopAPI\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAEEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T22:45:38.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShopAPI\\BellsFishShopAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "BellsFishShopAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShopAPI\\BellsFishShopAPI\\appsettings.json",
+              "RelativeToolTip": "BellsFishShopAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-05T22:40:28.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShopAPI\\BellsFishShopAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "BellsFishShopAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\robin.wilson\\source\\repos\\BellsFishShopAPI\\BellsFishShopAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "BellsFishShopAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T22:40:10.153Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
